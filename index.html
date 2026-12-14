@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>ピノケンのホームページ</title>
+  <style>
+    html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; font-family: "MS PGothic", sans-serif; }
+    .wrap { display: flex; height: 100vh; }
+    .nav { width: 130px; background: #e8eef5; padding: 14px 8px; border-right: 1px solid #cbd5e1; font-size: 13px; }
+    .nav a { display: block; margin: 10px 0; color: #1d4ed8; text-decoration: underline; }
+    .main {
+      flex: 1; padding: 16px 24px; overflow: hidden;
+      background-image: repeating-linear-gradient(
+        -12deg,
+        rgba(148,163,184,0.14) 0px,
+        rgba(148,163,184,0.14) 1px,
+        transparent 1px,
+        transparent 44px
+      );
+    }
+    h1 { text-align: center; font-size: 24px; margin: 4px 0 18px; font-weight: normal; }
+    .content { display: flex; gap: 28px; max-width: 720px; margin: 0 auto; align-items: flex-start; }
+    .left { width: 190px; text-align: center; font-size: 13px; line-height: 1.7; }
+    .icon-face {
+      position: relative;
+      width: 170px;
+      height: 170px;
+      margin: 0 auto 12px;
+      border: 5px solid #000;
+      border-radius: 50%;
+      background: #fff;
+      font-family: "Meiryo", "Hiragino Kaku Gothic ProN", "MS PGothic", sans-serif;
+      font-weight: 900;
+      color: #000;
+      user-select: none;
+      box-sizing: border-box;
+    }
+    .icon-face span { position: absolute; line-height: 1; }
+    .eye-l { left: 24px; top: 34px; font-size: 46px; transform: rotate(8deg); }
+    .eye-r { right: 22px; top: 32px; font-size: 44px; transform: rotate(-4deg); }
+    .nose  { left: 68px; top: 68px; font-size: 46px; }
+    .mouth { left: 50%; top: 102px; transform: translateX(-50%); font-size: 48px; font-family: "Arial Black", "Meiryo", sans-serif; }
+    .right { flex: 1; font-size: 13px; line-height: 1.8; }
+    .news-title { text-align: center; font-weight: bold; margin-bottom: 6px; }
+    .news-box { border-top: 1px solid #94a3b8; border-bottom: 1px solid #94a3b8; padding: 10px 4px; }
+    .note { margin-top: 14px; font-size: 12px; color: #334155; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="nav">
+      <a href="index.html">トップ</a>
+      <a href="movies.html">動画一覧</a>
+      <a href="gear.html">機材紹介</a>
+      <a href="yodan.html">余談</a>
+      <a href="channel.html">チャンネルURL</a>
+    </div>
+    <div class="main">
+      <h1>ピノケンのホームページ</h1>
+      <div class="content">
+        <div class="left">
+          <div class="icon-face" aria-label="ピノケンアイコン">
+            <span class="eye-l">へ</span>
+            <span class="eye-r">へ</span>
+            <span class="nose">、</span>
+            <span class="mouth">P</span>
+          </div>
+          <div><b>ピノケン</b></div>
+          <div>生年月日：2008年2月8日</div>
+          <div>血液型：A型</div>
+          <div>スタイル：年中タンクトップ</div>
+        </div>
+        <div class="right">
+          <div class="news-title">★★★　最新情報　★★★</div>
+          <div class="news-box">
+            <div>・ゲームチャンネルでマイクラ動画初投稿！（New!）</div>
+            <div>・ホームページ開設しましたー！</div>
+            <div>・Java版マイクラ録画設定と格闘中</div>
+          </div>
+          <p class="note">
+            ※画像ファイルは0枚！左のアイコンも「へ」「へ」「、」「P」のHTML文字だけで描画しています。
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
